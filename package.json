@@ -1,0 +1,49 @@
+{
+  "name": "pg-stripe-credit-guard",
+  "version": "0.1.0",
+  "description": "Monotonic Stripe webhook watermarks, subscription tombstones, and atomic PostgreSQL credit deduction guards in TypeScript and SQL.",
+  "license": "MIT",
+  "author": "Mark Lerner",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "sql",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "demo": "npm run build && node examples/demo.mjs"
+  },
+  "keywords": [
+    "stripe",
+    "postgresql",
+    "billing",
+    "idempotency",
+    "webhooks",
+    "credits",
+    "saas",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarkLernReBar/pg-stripe-credit-guard.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
